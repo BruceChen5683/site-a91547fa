@@ -1,0 +1,51 @@
+{
+  "title": "帮助欧美患者来华就医｜联系编辑",
+  "description": "用留言表单反馈预约入口错误、缺漏或隐私问题。",
+  "h1": "联系编辑",
+  "heroText": "请用本页表单留言，并留下便于回复的联系方式。没有固定回复时限。",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "feedback",
+      "title": "留言写什么",
+      "body": "按留言目的提供以下信息，便于定位记录或请求。",
+      "items": [
+        {
+          "title": "纠正入口",
+          "body": "写明城市、医院、院区和导航显示的入口；说明哪里不符，有新的院方页面可附链接。"
+        },
+        {
+          "title": "建议补充",
+          "body": "写明希望补充的医院或联系渠道，有公开来源可一并提供。可先查看[核验方法](/about/)。"
+        },
+        {
+          "title": "隐私请求",
+          "body": "说明要处理哪次留言，只提供定位所需的信息。请先阅读[留言隐私说明](/privacy/)，不要附患者资料。"
+        }
+      ]
+    },
+    {
+      "id": "hospital-questions",
+      "title": "这些问题请问医院",
+      "body": "预约进度、就诊安排和院方回复的含义，请向发出回复的医院确认。本站表单不转接医疗求助。"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "首页",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "联系编辑",
+        "item": "https://site.example/contact/"
+      }
+    ]
+  }
+}

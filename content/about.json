@@ -1,0 +1,59 @@
+{
+  "title": "帮助欧美患者来华就医｜预约渠道核验方法",
+  "description": "了解院方预约入口按什么范围核对，以及如何读懂导航结果。",
+  "h1": "预约渠道核验方法",
+  "heroText": "这是一份给来华就医前帮亲友联系医院的人用的导航。",
+  "ctas": [
+    {
+      "label": "查找院方预约入口",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "verify-scope",
+      "title": "按院方页面核对",
+      "body": "核对入口时，以院方公开页面标注的院区、服务对象和预约方式为准。国际门诊的入口不当作全院通用入口。",
+      "items": [
+        {
+          "title": "怎样区分预约与院区信息",
+          "body": "以[上海和睦家医院官网](https://shanghai.ufh.com.cn/)为例，预约和院区是分开的入口（查阅于2026年12月11日）。看到预约链接，并不等于确认该入口适用于每个院区。"
+        }
+      ]
+    },
+    {
+      "id": "build-result",
+      "title": "网页如何生成结果",
+      "body": "导航在网页中按城市筛选已核验记录，并按所选入口生成可复制的中英文询问清单；没有核实到同院备用联系路径时，会明确提示。"
+    },
+    {
+      "id": "service-boundary",
+      "title": "不代办预约",
+      "body": "导航不会替你向医院提交请求，也不替院方判断患者是否符合接诊条件。"
+    },
+    {
+      "id": "operator",
+      "title": "网站运营",
+      "body": "这是由站主运营的独立网站，不代表任何医院。发现记录有误，可[向编辑反馈](/contact/)。"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "首页",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "核验方法",
+        "item": "https://site.example/about/"
+      }
+    ]
+  }
+}
