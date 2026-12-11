@@ -3,7 +3,13 @@ import { siteConfig, findRoute, isPreviewDeployment } from "@/lib/site-config";
 import { loadPageContent } from "@/lib/content-loader";
 import { PageRenderer } from "@/components/PageRenderer";
 
-const homeRoute = findRoute("/") ?? siteConfig.routes[0];
+function requireHomeRoute() {
+  const route = findRoute("/");
+  if (!route) throw new Error("The hospital finder requires a homepage route.");
+  return route;
+}
+
+const homeRoute = requireHomeRoute();
 
 export async function generateMetadata(): Promise<Metadata> {
   const content = await loadPageContent(homeRoute.contentKey, homeRoute);
