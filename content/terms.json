@@ -1,60 +1,60 @@
 {
-  "title": "服务条款 — 帮助欧美患者来华就医",
-  "description": "帮助欧美患者来华就医 的服务条款：数据实践、承诺与联系方式。",
-  "h1": "服务条款",
-  "heroText": "本页说明 帮助欧美患者来华就医 的服务条款。最后更新见页脚版权年份；实践如有变更会先更新本页。",
+  "title": "Terms of use | China Hospital Guide",
+  "description": "Read the terms, limitations and acceptable uses of the hospital finder.",
+  "h1": "Terms of use",
+  "heroText": "These terms govern your use of the guide. See the footer for the copyright year. We update this page before changing our practices.",
   "ctas": [],
   "sections": [
     {
       "id": "acceptable-use",
-      "title": "可接受使用",
-      "body": "请合法地使用本站：只处理你有权使用的文件和内容，不要上传他人受保护的作品用于侵权用途，不要尝试干扰、过载或绕过本站的正常运行，也不要用自动化方式大量抓取页面。违反这些要求的使用可能被阻止。"
+      "title": "Acceptable use",
+      "body": "Use the site lawfully and only with material you have the right to use. Do not upload protected works for infringing purposes, interfere with or overload the site, bypass its normal operation or scrape pages in bulk. We may block use that violates these requirements."
     },
     {
       "id": "warranty-boundary",
-      "title": "免责声明",
-      "body": "本站按“现状”提供，不作任何明示或默示的保证，包括结果的准确性、适用于特定用途或服务不中断。工具结果仅供参考，作出重要决定前请自行核实。"
+      "title": "No warranty",
+      "body": "This guide is provided as is, without express or implied warranties of accuracy, fitness for a particular purpose or uninterrupted service. Verify the information with the hospital before making important decisions."
     },
     {
       "id": "liability",
-      "title": "责任限制",
-      "body": "在法律允许的最大范围内，运营者不对因使用或无法使用本站而产生的任何间接、附带或后果性损失负责，包括数据或文件的丢失。请保留原始文件的备份。"
+      "title": "Limits of liability",
+      "body": "To the fullest extent permitted by law, the operator is not liable for indirect, incidental or consequential loss resulting from use or inability to use the site, including lost files or data. Keep backups of original files."
     },
     {
       "id": "termination",
-      "title": "条款",
-      "body": "你可以随时停止使用本站。对违反本条款的使用，运营者可以暂停或终止其访问；运营者也可以修改或关闭本站或其中某项功能。付费方案剩余期限的处理以退款政策为准。"
+      "title": "Ending access",
+      "body": "You can stop using the site at any time. The operator may suspend access for violations and may change or discontinue the site or a feature. Any remaining paid plan term is subject to the applicable refund policy."
     },
     {
       "id": "non-affiliation",
-      "title": "非官方声明",
-      "body": "本站是独立的非官方资料站，与其所介绍的产品或商标持有者无从属、赞助或背书关系。所有商标归其各自持有者所有。"
+      "title": "Independent status",
+      "body": "This independent guide is not affiliated with, sponsored by or endorsed by the organizations or trademark owners it mentions. All trademarks belong to their respective owners."
     },
     {
       "id": "terms",
-      "title": "接受条款",
-      "body": "使用 帮助欧美患者来华就医 即表示你同意本条款。如果你不同意，请停止使用本站。本站免费提供，无需注册；你可以随时停止使用，无需通知任何人。"
+      "title": "Accepting these terms",
+      "body": "By using China Hospital Guide, you agree to these terms. If you disagree, stop using the site. The guide is free, requires no account and you may leave at any time without notice."
     },
     {
       "id": "your-content",
-      "title": "你的内容",
-      "body": "你提供的文件、文字和设置始终属于你。本站只为完成你请求的处理而使用它们；在浏览器内完成的处理不会把内容发送给运营者。你对自己提供的内容及其使用方式负责。"
+      "title": "Your content",
+      "body": "You retain ownership of your files, text and settings. They are used only for the processing you request. Processing in your browser does not send content to the operator. You are responsible for the content you provide and how you use it."
     },
     {
       "id": "intellectual-property",
-      "title": "知识产权",
-      "body": "本站的文字、设计、代码和图片属于 帮助欧美患者来华就医 的运营者或其许可方。你可以为个人或商业用途使用本站工具生成的结果；未经许可，不得整体复制或转售本站本身。"
+      "title": "Intellectual property",
+      "body": "The operator or its licensors own the site’s text, design, code and images. You may use tool results for personal or commercial purposes. Do not copy or resell the site as a whole without permission."
     },
     {
       "id": "changes-to-these-terms",
-      "title": "条款变更",
-      "body": "本条款可能随站点变化而更新。更新后的条款发布在本页并即时生效；更新后继续使用即表示接受新条款。"
+      "title": "Changes to these terms",
+      "body": "We may update these terms as the site changes. Revised terms take effect when posted here. Continued use means you accept the new terms."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "服务条款",
+    "name": "Terms of use",
     "dateModified": "2026-12-11"
   }
 }

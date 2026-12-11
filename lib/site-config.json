@@ -1,9 +1,9 @@
 {
   "title": "帮助欧美患者来华就医",
-  "description": "为替亲友联系医院的家属提供北京、上海官方预约和咨询入口，以及可复制的双语询问清单。",
+  "description": "Find official hospital contacts in Beijing and Shanghai and copy questions to ask before travelling for care in China.",
   "brandName": "帮助欧美患者来华就医",
   "domain": "site-a91547fa.shipsite-preview.dev",
-  "language": "zh",
+  "language": "en",
   "locales": [],
   "routes": [
     {
@@ -186,7 +186,7 @@
   ],
   "nav": [
     {
-      "label": "预约导航",
+      "label": "Hospital finder",
       "href": "/"
     }
   ],
@@ -739,5 +739,8 @@
       ]
     }
   ],
-  "footerNote": "本站独立运营，不代表院方，也不提供诊疗建议。"
+  "footerNote": "Independent guide. We do not represent any hospital or provide medical advice.",
+  "analyticsTags": {
+    "ga4": "G-64P50XR1RT"
+  }
 }
