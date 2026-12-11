@@ -1,0 +1,1 @@
+CREATE TABLE shipsite_events (id TEXT PRIMARY KEY,name TEXT NOT NULL,path TEXT NOT NULL,props TEXT NOT NULL,occurred_at INTEGER NOT NULL,sid TEXT NOT NULL);

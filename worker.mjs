@@ -1,3 +1,4 @@
+import {recordEvent} from './backend/events.mjs';
 import { contact, cleanup } from './backend/contact.mjs';
 // CSP script-src (CSP_SCRIPT_SRC wrangler var):
 //   unset / anything else -> no script-src of either kind (the default). The
@@ -163,7 +164,7 @@ export default {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const url = new URL(request.url);
-    const response = url.pathname === '/api/_site/contact' ? await contact(request, env) : await env.ASSETS.fetch(request);
+    const response = url.pathname === '/api/_site/contact' ? await contact(request, env) : url.pathname === '/api/_site/events' ? await recordEvent(request,env) : await env.ASSETS.fetch(request);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
     if (cacheControl) headers.set("Cache-Control", cacheControl);

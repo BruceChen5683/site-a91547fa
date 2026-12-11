@@ -1,45 +1,45 @@
 {
-  "title": "隐私政策 — 帮助欧美患者来华就医",
-  "description": "帮助欧美患者来华就医 的隐私政策：数据实践、承诺与联系方式。",
-  "h1": "隐私政策",
-  "heroText": "本页说明 帮助欧美患者来华就医 的隐私政策。最后更新见页脚版权年份；实践如有变更会先更新本页。",
+  "title": "Privacy policy | China Hospital Guide",
+  "description": "How the guide handles your choices and messages, and how to contact us about your data.",
+  "h1": "Privacy policy",
+  "heroText": "This policy explains how we handle your information. See the footer for the copyright year. We will update this page before changing our practices.",
   "ctas": [],
   "sections": [
     {
       "id": "data-categories",
-      "title": "我们收集哪些数据",
-      "body": "[预约导航](/)只需要城市和院方入口。两项选择用于在当前页面生成中英文询问清单，不会发送给站主。只有提交站务留言时，留言主题、正文及你自愿留下的回复邮箱才会发送给本站。"
+      "title": "What information we collect",
+      "body": "The [hospital finder](/) needs only a city and a hospital contact. Your browser uses both to prepare your questions without sending them to us. If you submit a site message, we receive its topic, text and any reply email you choose to provide."
     },
     {
       "id": "processors",
-      "title": "谁处理这些信息",
-      "body": "浏览器在本机筛选公开的院方记录。站务留言由本站通过 Cloudflare D1 保存，供站主查看；本站不将留言转交医院。打开院方链接后，院方网站的信息处理以其自身政策为准。"
+      "title": "Who handles your information",
+      "body": "Your browser filters public hospital records on your device. We store site messages in Cloudflare D1 for the operator to review; we do not forward them to hospitals. A hospital’s own privacy policy applies when you open its website."
     },
     {
       "id": "retention",
-      "title": "保留多久",
-      "body": "切换城市会清除上一家医院的选择，关闭页面后本站不会保存清单。你自行复制的文字由你管理。留言保留 90 天，每日清理到期记录。"
+      "title": "How long we keep information",
+      "body": "Changing cities clears the previous hospital selection. The guide does not keep your checklist after you close the page. You control any text you copy. Messages are retained for 90 days; expired records are cleared daily."
     },
     {
       "id": "rights-contact",
-      "title": "更正与删除",
-      "body": "如需查阅、更正或删除留言，请在[联系编辑](/contact/)中选择隐私相关主题，提供提交日期和能定位留言的简短说明，无需提供证件号码或病历。"
+      "title": "Access, corrections and deletion",
+      "body": "To access, correct or delete a message, select the privacy topic on the [contact page](/contact/). Give the submission date and a short description so we can locate it. Do not include identification numbers or medical records."
     },
     {
       "id": "non-affiliation",
-      "title": "非官方声明",
-      "body": "本站是独立的非官方资料站，与其所介绍的产品或商标持有者无从属、赞助或背书关系。所有商标归其各自持有者所有。"
+      "title": "Independent status",
+      "body": "This independent guide is not affiliated with, sponsored by or endorsed by the organizations or trademark owners it mentions. All trademarks belong to their respective owners."
     },
     {
       "id": "your-files",
-      "title": "不要提交患者资料",
-      "body": "导航不提供文件上传，也不需要诊断、检查结果或患者联系方式。请勿在站务留言中填写这些内容；咨询就诊材料时，请直接使用院方公布的渠道。"
+      "title": "Keep medical information private",
+      "body": "The finder has no file upload and does not need your diagnosis, test results or patient contact details. Do not include them in a site message. Ask the hospital directly how to submit medical documents."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "隐私政策",
+    "name": "Privacy policy",
     "dateModified": "2026-12-11"
   }
 }

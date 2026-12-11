@@ -1,7 +1,7 @@
 {
-  "name": "帮助欧美患者来华就医",
-  "short_name": "帮助欧美患者来华就医",
-  "description": "为替亲友联系医院的家属提供北京、上海官方预约和咨询入口，以及可复制的双语询问清单。",
+  "name": "China Hospital Guide",
+  "short_name": "China Hospital Guide",
+  "description": "Find official hospital contacts in Beijing and Shanghai and copy questions to ask before travelling for care in China.",
   "start_url": "/",
   "display": "browser",
   "background_color": "#f5f5ef",

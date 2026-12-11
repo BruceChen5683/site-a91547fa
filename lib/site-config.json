@@ -1,19 +1,19 @@
 {
-  "title": "帮助欧美患者来华就医",
-  "description": "为替亲友联系医院的家属提供北京、上海官方预约和咨询入口，以及可复制的双语询问清单。",
-  "brandName": "帮助欧美患者来华就医",
+  "title": "China Hospital Guide",
+  "description": "Find official hospital contacts in Beijing and Shanghai and copy questions to ask before travelling for care in China.",
+  "brandName": "China Hospital Guide",
   "domain": "site-a91547fa.shipsite-preview.dev",
-  "language": "zh",
+  "language": "en",
   "locales": [],
   "routes": [
     {
       "path": "/",
       "contentKey": "home",
-      "title": "帮助欧美患者来华就医｜北京、上海免费预约导航",
-      "description": "帮助欧美患者来华就医：免费查找北京、上海的院方预约和咨询渠道，准备可复制的中英文问题，查看同院备用联系方式。",
+      "title": "Beijing and Shanghai hospital contacts | China Hospital Guide",
+      "description": "Find official booking and inquiry contacts in Beijing and Shanghai, copy questions for the hospital and check for another contact at the same institution.",
       "index": true,
       "canonical": "/",
-      "navLabel": "预约导航",
+      "navLabel": "Hospital finder",
       "role": "home",
       "routeArchetype": "home_tool",
       "indexPolicy": "index",
@@ -47,11 +47,11 @@
     {
       "path": "/about/",
       "contentKey": "about",
-      "title": "帮助欧美患者来华就医｜预约渠道核验方法",
-      "description": "了解院方预约入口按什么范围核对，以及如何读懂导航结果。",
+      "title": "How we verify hospital contacts | China Hospital Guide",
+      "description": "See which hospital contacts we verify and how to interpret your results.",
       "index": false,
       "canonical": "/about/",
-      "navLabel": "核验方法",
+      "navLabel": "Verification method",
       "role": "about",
       "routeArchetype": "article_guide",
       "indexPolicy": "noindex",
@@ -75,11 +75,11 @@
     {
       "path": "/contact/",
       "contentKey": "contact",
-      "title": "帮助欧美患者来华就医｜联系编辑",
-      "description": "用留言表单反馈预约入口错误、缺漏或隐私问题。",
+      "title": "Contact the editor | China Hospital Guide",
+      "description": "Report an incorrect hospital contact, suggest a missing channel or submit a privacy request.",
       "index": false,
       "canonical": "/contact/",
-      "navLabel": "联系编辑",
+      "navLabel": "Contact the editor",
       "role": "contact",
       "routeArchetype": "article_guide",
       "indexPolicy": "noindex",
@@ -103,11 +103,11 @@
     {
       "path": "/privacy/",
       "contentKey": "privacy",
-      "title": "帮助欧美患者来华就医｜隐私说明",
-      "description": "了解使用预约导航、给站主留言和访问院方渠道时的信息处理。",
+      "title": "Privacy information | China Hospital Guide",
+      "description": "Learn how information is handled in the finder, in site messages and on hospital websites.",
       "index": false,
       "canonical": "/privacy/",
-      "navLabel": "隐私说明",
+      "navLabel": "Privacy information",
       "role": "legal",
       "routeArchetype": "legal",
       "indexPolicy": "noindex",
@@ -131,11 +131,11 @@
     {
       "path": "/terms/",
       "contentKey": "terms",
-      "title": "帮助欧美患者来华就医｜使用条款",
-      "description": "查看预约导航的用途、预约确认规则和使用要求。",
+      "title": "Terms of use | China Hospital Guide",
+      "description": "Understand the finder’s purpose, appointment confirmations and rules for use.",
       "index": false,
       "canonical": "/terms/",
-      "navLabel": "使用条款",
+      "navLabel": "Terms of use",
       "role": "legal",
       "routeArchetype": "legal",
       "indexPolicy": "noindex",
@@ -159,11 +159,11 @@
     {
       "path": "/cookies/",
       "contentKey": "cookies",
-      "title": "帮助欧美患者来华就医｜浏览器存储说明",
-      "description": "了解如何查看和清除预约导航的浏览器存储，以及打开院方网站后应在哪里查看相关设置。",
+      "title": "Browser storage | China Hospital Guide",
+      "description": "Learn about browser storage for the finder and where to check settings on hospital websites.",
       "index": false,
       "canonical": "/https://site.example/cookies/",
-      "navLabel": "帮助欧美患者来华就医｜浏览器存储说明",
+      "navLabel": "Browser storage | China Hospital Guide",
       "routeArchetype": "legal",
       "indexPolicy": "noindex",
       "routeCompositionRequired": true,
@@ -186,7 +186,7 @@
   ],
   "nav": [
     {
-      "label": "预约导航",
+      "label": "Hospital finder",
       "href": "/"
     }
   ],
@@ -200,8 +200,8 @@
     "font": "system-ui, sans-serif"
   },
   "visual": {
-    "radiusFamily": "六像素短圆角",
-    "buttonGeometry": "平底短圆角长方形",
+    "radiusFamily": "Small rounded corners",
+    "buttonGeometry": "Flat rounded rectangle",
     "sectionSequence": [],
     "density": "comfortable",
     "motion": "responsive",
@@ -226,9 +226,9 @@
       "headingFont": "'LXGW WenKai TC', KaiTi, serif"
     },
     "variantDefaults": {
-      "tool": "白色联系面，回信式双语正文"
+      "tool": "White contact panel with inquiry text"
     },
-    "aestheticDirection": "双语联系笺",
+    "aestheticDirection": "Hospital inquiry note",
     "customDialect": {
       "space": {
         "related": 0.9,
@@ -239,8 +239,8 @@
     },
     "firstScreenBrief": "",
     "brandVoice": {
-      "headline": "替亲友问对院方",
-      "lede": "按城市找到院方入口，带走可以转给亲友的中英文问题。"
+      "headline": "Contact the right hospital",
+      "lede": "Find a hospital by city and take your questions with you."
     },
     "signatureObject": "",
     "subjectInventory": []
@@ -260,7 +260,7 @@
             },
             {
               "type": "tool",
-              "variant": "同一院方的一笺双语",
+              "variant": "Questions for your hospital",
               "source": "booking-finder",
               "capability": "booking-finder"
             }
@@ -337,7 +337,7 @@
           },
           {
             "type": "group",
-            "variant": "可发送的站务留言表单及回执",
+            "variant": "Site message form and receipt",
             "children": [
               {
                 "type": "actions"
@@ -457,7 +457,7 @@
               },
               {
                 "type": "tool",
-                "variant": "同一院方的一笺双语",
+                "variant": "Questions for your hospital",
                 "source": "booking-finder",
                 "capability": "booking-finder"
               }
@@ -494,65 +494,65 @@
   "toolSpecs": [
     {
       "id": "booking-finder",
-      "title": "查找院方入口",
-      "jtbd": "根据用户选择的城市筛选并显示已核验的院方预约和咨询记录，再为用户选中的入口生成可复制的中英文询问清单，并显示已核验的同院备用联系路径；如无该路径，则明确提示暂无已核实的同院备用渠道。",
+      "title": "Find a hospital contact",
+      "jtbd": "Filter verified hospital contacts by city, prepare an inquiry checklist and see whether another contact at the same hospital has been verified.",
       "inputs": [
         {
           "id": "city",
           "kind": "select",
-          "label": "选择就诊城市",
+          "label": "Choose your city",
           "required": true,
           "options": [
             {
-              "value": "上海",
-              "label": "上海"
+              "value": "Shanghai",
+              "label": "Shanghai"
             },
             {
-              "value": "北京",
-              "label": "北京"
+              "value": "Beijing",
+              "label": "Beijing"
             }
           ]
         },
         {
           "id": "channel",
           "kind": "select",
-          "label": "选择院方入口",
+          "label": "Choose a hospital contact",
           "required": true,
           "options": [
             {
               "value": "shanghai-jiahui",
-              "label": "嘉会国际患者咨询"
+              "label": "Jiahui international patient inquiries"
             },
             {
               "value": "shanghai-ufh",
-              "label": "上海和睦家预约"
+              "label": "Shanghai United Family appointments"
             },
             {
               "value": "beijing-ufh",
-              "label": "北京和睦家预约"
+              "label": "Beijing United Family appointments"
             },
             {
               "value": "beijing-pumch",
-              "label": "北京协和国际门诊预约说明"
+              "label": "Peking Union international clinic booking guide"
             }
           ]
         }
       ],
       "output": {
-        "label": "中英文询问清单",
-        "description": "按城市限选入口；呈现机构、用途、出处、核验日、双语问题和已核实的同院备用路径；可复制或手动选取。"
+        "label": "Inquiry checklist",
+        "description": "Select a contact by city. Review the hospital, purpose, source, verification date, questions and alternate contact. Copy or select the text."
       },
       "acceptance": [
         {
           "id": "shanghai-inquiry",
           "given": {
-            "city": "上海",
+            "city": "Shanghai",
             "channel": "shanghai-jiahui"
           },
           "expect": [
             {
               "kind": "contains",
-              "value": "嘉会"
+              "value": "Jiahui"
             },
             {
               "kind": "contains",
@@ -571,13 +571,13 @@
         {
           "id": "beijing-appointment",
           "given": {
-            "city": "北京",
+            "city": "Beijing",
             "channel": "beijing-ufh"
           },
           "expect": [
             {
               "kind": "contains",
-              "value": "北京和睦家"
+              "value": "Beijing United Family"
             },
             {
               "kind": "contains",
@@ -589,21 +589,21 @@
             },
             {
               "kind": "not-contains",
-              "value": "嘉会"
+              "value": "Jiahui"
             }
           ]
         }
       ],
       "execution": "client",
       "privacy": "in-browser",
-      "privacyNote": "在浏览器筛选随站发布的公开记录，不传送选择或清单。"
+      "privacyNote": "Your browser filters published records without sending your choices or questions."
     }
   ],
   "runtimeRequirements": {
     "requiresCapability": true,
     "requiredCapabilityOperations": [],
     "toolPromises": [
-      "根据用户选择的城市筛选并显示已核验的院方预约和咨询记录，再为用户选中的入口生成可复制的中英文询问清单，并显示已核验的同院备用联系路径；如无该路径，则明确提示暂无已核实的同院备用渠道。"
+      "Filter verified hospital contacts by city, prepare an inquiry checklist and see whether another contact at the same hospital has been verified."
     ],
     "requiresAuth": false,
     "requiresBilling": false
@@ -705,39 +705,42 @@
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
     {
-      "title": "预约导航",
+      "title": "Hospital finder",
       "links": [
         {
-          "label": "预约导航",
+          "label": "Hospital finder",
           "href": "/"
         },
         {
-          "label": "核验方法",
+          "label": "Verification method",
           "href": "/about/"
         },
         {
-          "label": "联系编辑",
+          "label": "Contact the editor",
           "href": "/contact/"
         }
       ]
     },
     {
-      "title": "使用说明",
+      "title": "Guide",
       "links": [
         {
-          "label": "隐私说明",
+          "label": "Privacy information",
           "href": "/privacy/"
         },
         {
-          "label": "使用条款",
+          "label": "Terms of use",
           "href": "/terms/"
         },
         {
-          "label": "浏览器存储说明",
+          "label": "Browser storage",
           "href": "/cookies/"
         }
       ]
     }
   ],
-  "footerNote": "本站独立运营，不代表院方，也不提供诊疗建议。"
+  "footerNote": "Independent guide. We do not represent any hospital or provide medical advice.",
+  "analyticsTags": {
+    "ga4": "G-64P50XR1RT"
+  }
 }

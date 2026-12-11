@@ -1,11 +1,11 @@
 {
-  "title": "帮助欧美患者来华就医｜预约渠道核验方法",
-  "description": "了解院方预约入口按什么范围核对，以及如何读懂导航结果。",
-  "h1": "预约渠道核验方法",
-  "heroText": "这是一份给来华就医前帮亲友联系医院的人用的导航。",
+  "title": "How we verify hospital contacts | China Hospital Guide",
+  "description": "See which hospital contacts we verify and how to interpret your results.",
+  "h1": "How we verify hospital contacts",
+  "heroText": "Use this guide to contact a hospital directly before travelling from Europe or North America for care in China.",
   "ctas": [
     {
-      "label": "查找院方预约入口",
+      "label": "Find a hospital contact",
       "href": "/",
       "primary": true
     }
@@ -13,29 +13,29 @@
   "sections": [
     {
       "id": "verify-scope",
-      "title": "按院方页面核对",
-      "body": "核对入口时，以院方公开页面标注的院区、服务对象和预约方式为准。国际门诊的入口不当作全院通用入口。",
+      "title": "Check the hospital’s own page",
+      "body": "We check the campus, patients served and booking method listed on the hospital website. A contact for an international clinic is not necessarily valid hospital-wide.",
       "items": [
         {
-          "title": "怎样区分预约与院区信息",
-          "body": "以[上海和睦家医院官网](https://shanghai.ufh.com.cn/)为例，预约和院区是分开的入口（查阅于2026年12月11日）。看到预约链接，并不等于确认该入口适用于每个院区。"
+          "title": "Appointments and campus information",
+          "body": "For example, the [Shanghai United Family website](https://shanghai.ufh.com.cn/) lists appointments and campuses separately (checked 11 December 2026). A booking link alone does not confirm it applies to every campus."
         }
       ]
     },
     {
       "id": "build-result",
-      "title": "网页如何生成结果",
-      "body": "导航在网页中按城市筛选已核验记录，并按所选入口生成可复制的中英文询问清单；没有核实到同院备用联系路径时，会明确提示。"
+      "title": "How results are prepared",
+      "body": "Your browser filters verified listings by city and prepares questions you can copy for your selected contact. If we have not verified another contact at that hospital, the result says so."
     },
     {
       "id": "service-boundary",
-      "title": "不代办预约",
-      "body": "导航不会替你向医院提交请求，也不替院方判断患者是否符合接诊条件。"
+      "title": "We do not book appointments",
+      "body": "We do not submit requests for you or decide whether a hospital can accept you as a patient."
     },
     {
       "id": "operator",
-      "title": "网站运营",
-      "body": "这是由站主运营的独立网站，不代表任何医院。发现记录有误，可[向编辑反馈](/contact/)。"
+      "title": "Who runs this site",
+      "body": "This site is independently operated and does not represent any hospital. [Contact the editor](/contact/) if you find an error."
     }
   ],
   "schema": {
@@ -45,13 +45,13 @@
       {
         "@type": "ListItem",
         "position": 1,
-        "name": "首页",
+        "name": "Home",
         "item": "https://site.example/"
       },
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "核验方法",
+        "name": "Verification method",
         "item": "https://site.example/about/"
       }
     ]
