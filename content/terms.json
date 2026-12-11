@@ -1,0 +1,42 @@
+{
+  "title": "帮助欧美患者来华就医｜使用条款",
+  "description": "查看预约导航的用途、预约确认规则和使用要求。",
+  "h1": "使用条款",
+  "heroText": "本站提供预约入口信息和沟通参考，不提供医疗建议。",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "appointment-confirmation",
+      "title": "以院方确认为准",
+      "body": "入口可能变更；已发出询问不等于预约成功。请在安排出行前向院方确认接诊安排。"
+    },
+    {
+      "id": "external-channels",
+      "title": "院方渠道规则",
+      "body": "进入外部渠道后，请遵守该渠道公布的使用规则。有关公开入口的筛选范围，请查看[核验方法](/about/)。"
+    },
+    {
+      "id": "acceptable-use",
+      "title": "使用本站",
+      "body": "请勿冒用他人身份、发送垃圾留言或干扰网站运行。发现入口失效时，可[报告记录问题](/contact/)。"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "首页",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "使用条款",
+        "item": "https://site.example/terms/"
+      }
+    ]
+  }
+}

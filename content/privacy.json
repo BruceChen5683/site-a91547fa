@@ -1,0 +1,42 @@
+{
+  "title": "帮助欧美患者来华就医｜隐私说明",
+  "description": "了解使用预约导航、给站主留言和访问院方渠道时的信息处理。",
+  "h1": "隐私说明",
+  "heroText": "请勿在本站提交病历、护照号码或检查结果。",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "finder-data",
+      "title": "查找入口",
+      "body": "[预约导航](/)根据城市和所选入口整理询问清单，不需要患者身份或健康信息。"
+    },
+    {
+      "id": "message-data",
+      "title": "留言资料",
+      "body": "表单会保存你提交的内容和联系方式，供站主处理和回复。要更正或删除留言，可通过[联系表单](/contact/)提出。"
+    },
+    {
+      "id": "hospital-data",
+      "title": "发给院方的资料",
+      "body": "向院方发送清单或填写院方表单后，资料由接收方按其规则处理。请先确认入口归属，并查看院方的隐私说明。"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "首页",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "隐私说明",
+        "item": "https://site.example/privacy/"
+      }
+    ]
+  }
+}

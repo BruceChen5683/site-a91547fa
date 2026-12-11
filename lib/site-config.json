@@ -1,0 +1,731 @@
+{
+  "title": "帮助欧美患者来华就医",
+  "description": "为替亲友联系医院的家属提供北京、上海官方预约和咨询入口，以及可复制的双语询问清单。",
+  "brandName": "帮助欧美患者来华就医",
+  "domain": "site-a91547fa.shipsite-preview.dev",
+  "language": "zh",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "帮助欧美患者来华就医｜北京、上海免费预约导航",
+    "description": "帮助欧美患者来华就医：免费查找北京、上海的院方预约和咨询渠道，准备可复制的中英文问题，查看同院备用联系方式。",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "预约导航",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "2e5022bf813523d0216fbabcb35f1fea79d75df52751feff478eae49a42b6cb8",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:25375c84795feb7ea5787220ba15bfaf3c444cf45c7ae527a50d68b423b5b155",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-11"
+  },
+  {
+    "path": "/about/",
+    "contentKey": "about",
+    "title": "帮助欧美患者来华就医｜预约渠道核验方法",
+    "description": "了解院方预约入口按什么范围核对，以及如何读懂导航结果。",
+    "index": false,
+    "canonical": "/about/",
+    "navLabel": "核验方法",
+    "role": "about",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/about/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "0944362cc27db92af3b53074a8f4348248d546bbf0be67c0c2fa0bda9453c67b",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:8c89885b36945ab4d6052743d30058c7fde5a58625b27022aa440d77bf9c5274",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-11"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "帮助欧美患者来华就医｜联系编辑",
+    "description": "用留言表单反馈预约入口错误、缺漏或隐私问题。",
+    "index": false,
+    "canonical": "/contact/",
+    "navLabel": "联系编辑",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "ef8570d6cba4be6ca6b0a244ccd8c658e69f9ffdf2987abace09dc1ec673e577",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:be76f4ffd407e1ed89853876a7d3ebe782c67db0c668471bc9371ea431a0452c",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-11"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "帮助欧美患者来华就医｜隐私说明",
+    "description": "了解使用预约导航、给站主留言和访问院方渠道时的信息处理。",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "隐私说明",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "46329500ce2e6c173d41540c2155476237a22dda2e861663ca658d2d2c4a9ca3",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:cb856e0884185555de967f8ac693a1ff0e8ba0790e76216664d6503435a32d95",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-11"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "帮助欧美患者来华就医｜使用条款",
+    "description": "查看预约导航的用途、预约确认规则和使用要求。",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "使用条款",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "cce0d4c9634122d0f65c80c4baf2d73a574a59ad25f19fe4439570f2568d77ac",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:0b32dadca71b6819110e068bcc047339df94ec07865e82a3fc3adfcdd730ab52",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-11"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "帮助欧美患者来华就医｜浏览器存储说明",
+    "description": "了解如何查看和清除预约导航的浏览器存储，以及打开院方网站后应在哪里查看相关设置。",
+    "index": false,
+    "canonical": "/https://site.example/cookies/",
+    "navLabel": "帮助欧美患者来华就医｜浏览器存储说明",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/cookies/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "8b878249a92b2e12a8db9ab09d80b49dc00a8e653c80f1644b21fc9da847b882",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:8d4f9f474093c0c2598026e21d5615a8e59c93a63b6744df2f5ed1abd9e57d81",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-11"
+  }
+],
+  "nav": [
+  {
+    "label": "预约导航",
+    "href": "/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#f5f5ef",
+  "surface": "#ffffff",
+  "text": "#22251c",
+  "accent": "#514714",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "radiusFamily": "六像素短圆角",
+  "buttonGeometry": "平底短圆角长方形",
+  "sectionSequence": [],
+  "density": "comfortable",
+  "motion": "responsive",
+  "motionMotifs": [],
+  "typeScale": 1.32,
+  "headingWeight": 600,
+  "headingCase": "none",
+  "contentMeasure": 80,
+  "maxWidth": 1200,
+  "colors": {
+    "background": "#f5f5ef",
+    "surface": "#ffffff",
+    "text": "#22251c",
+    "accent": "#514714",
+    "secondary": "#e8cf54",
+    "gradient": {
+      "angle": 195,
+      "from": "#e1e0d5",
+      "to": "#c4c1ad"
+    },
+    "font": "'PingFang SC', 'Microsoft YaHei', sans-serif",
+    "headingFont": "'LXGW WenKai TC', KaiTi, serif"
+  },
+  "variantDefaults": {
+    "tool": "白色联系面，回信式双语正文"
+  },
+  "aestheticDirection": "双语联系笺",
+  "customDialect": {
+    "space": {
+      "related": 0.9,
+      "group": 1.1,
+      "section": 1.1
+    },
+    "textureOpacity": 0
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "替亲友问对院方",
+    "lede": "按城市找到院方入口，带走可以转给亲友的中英文问题。"
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "stack",
+        "children": [
+          {
+            "type": "hero"
+          },
+          {
+            "type": "tool",
+            "variant": "同一院方的一笺双语",
+            "source": "booking-finder",
+            "capability": "booking-finder"
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "source": "booking-finder",
+        "mobilePresentation": "cards"
+      },
+      {
+        "type": "steps",
+        "source": "contact-checklist"
+      },
+      {
+        "type": "prose",
+        "source": "examples-and-limits"
+      },
+      {
+        "type": "faq"
+      },
+      {
+        "type": "actions",
+        "source": "return-to-finder"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/about/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "verify-scope"
+        },
+        {
+          "type": "prose",
+          "source": "build-result"
+        },
+        {
+          "type": "prose",
+          "source": "service-boundary"
+        },
+        {
+          "type": "prose",
+          "source": "operator"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "group",
+          "variant": "可发送的站务留言表单及回执",
+          "children": [
+            {
+              "type": "actions"
+            },
+            {
+              "type": "prose",
+              "source": "feedback"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "source": "hospital-questions"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "finder-data"
+        },
+        {
+          "type": "prose",
+          "source": "message-data"
+        },
+        {
+          "type": "prose",
+          "source": "hospital-data"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "appointment-confirmation"
+        },
+        {
+          "type": "prose",
+          "source": "external-channels"
+        },
+        {
+          "type": "prose",
+          "source": "acceptable-use"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/cookies/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "browser-storage"
+        },
+        {
+          "type": "prose",
+          "source": "external-sites"
+        },
+        {
+          "type": "prose",
+          "source": "storage-questions"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "stack",
+          "children": [
+            {
+              "type": "hero"
+            },
+            {
+              "type": "tool",
+              "variant": "同一院方的一笺双语",
+              "source": "booking-finder",
+              "capability": "booking-finder"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "source": "booking-finder",
+          "mobilePresentation": "cards"
+        },
+        {
+          "type": "steps",
+          "source": "contact-checklist"
+        },
+        {
+          "type": "prose",
+          "source": "examples-and-limits"
+        },
+        {
+          "type": "faq"
+        },
+        {
+          "type": "actions",
+          "source": "return-to-finder"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "booking-finder",
+    "title": "查找院方入口",
+    "jtbd": "根据用户选择的城市筛选并显示已核验的院方预约和咨询记录，再为用户选中的入口生成可复制的中英文询问清单，并显示已核验的同院备用联系路径；如无该路径，则明确提示暂无已核实的同院备用渠道。",
+    "inputs": [
+      {
+        "id": "city",
+        "kind": "select",
+        "label": "选择就诊城市",
+        "required": true,
+        "options": [
+          {
+            "value": "上海",
+            "label": "上海"
+          },
+          {
+            "value": "北京",
+            "label": "北京"
+          }
+        ]
+      },
+      {
+        "id": "channel",
+        "kind": "select",
+        "label": "选择院方入口",
+        "required": true,
+        "options": [
+          {
+            "value": "shanghai-jiahui",
+            "label": "嘉会国际患者咨询"
+          },
+          {
+            "value": "shanghai-ufh",
+            "label": "上海和睦家预约"
+          },
+          {
+            "value": "beijing-ufh",
+            "label": "北京和睦家预约"
+          },
+          {
+            "value": "beijing-pumch",
+            "label": "北京协和国际门诊预约说明"
+          }
+        ]
+      }
+    ],
+    "output": {
+      "label": "中英文询问清单",
+      "description": "按城市限选入口；呈现机构、用途、出处、核验日、双语问题和已核实的同院备用路径；可复制或手动选取。"
+    },
+    "acceptance": [
+      {
+        "id": "shanghai-inquiry",
+        "given": {
+          "city": "上海",
+          "channel": "shanghai-jiahui"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "嘉会"
+          },
+          {
+            "kind": "contains",
+            "value": "internationaloffice@jiahui.com"
+          },
+          {
+            "kind": "contains",
+            "value": "+86 (021) 5339 3393"
+          },
+          {
+            "kind": "contains",
+            "value": "English"
+          }
+        ]
+      },
+      {
+        "id": "beijing-appointment",
+        "given": {
+          "city": "北京",
+          "channel": "beijing-ufh"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "北京和睦家"
+          },
+          {
+            "kind": "contains",
+            "value": "4008919191@ufh.com.cn"
+          },
+          {
+            "kind": "contains",
+            "value": "(010) 5927 7000"
+          },
+          {
+            "kind": "not-contains",
+            "value": "嘉会"
+          }
+        ]
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "在浏览器筛选随站发布的公开记录，不传送选择或清单。"
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["根据用户选择的城市筛选并显示已核验的院方预约和咨询记录，再为用户选中的入口生成可复制的中英文询问清单，并显示已核验的同院备用联系路径；如无该路径，则明确提示暂无已核实的同院备用渠道。"],"requiresAuth":false,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": null,
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "6aca84a1e022e4e432f4c576c62e87d38f2663a5f9b8794f469fa4877c515f2a",
+  "assetPlan": [
+  {
+    "path": "/images/entities/shanghai-ufh.svg",
+    "subject": "",
+    "purpose": "",
+    "alt": "entity icon",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "shanghai-ufh",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/shanghai-jiahui.svg",
+    "subject": "",
+    "purpose": "",
+    "alt": "entity icon",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "shanghai-jiahui",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/beijing-ufh.svg",
+    "subject": "",
+    "purpose": "",
+    "alt": "entity icon",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "beijing-ufh",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/beijing-pumch.svg",
+    "subject": "",
+    "purpose": "",
+    "alt": "entity icon",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "beijing-pumch",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#F5F5EF;--text:#22251C;--surface:#FFFFFF;--surface-alt:#E8CF54;--accent:#514714;--on-accent:#FFFFFF;--line:#686854;--radius:6px}body{background:var(--background);color:var(--text);font-family:'PingFang SC','Microsoft YaHei',sans-serif;line-height:1.8}.ss-hero{background:var(--surface-alt)}h1,h2{font-family:'LXGW WenKai TC',KaiTi,serif;font-weight:600}.ss-tool{background:var(--surface);border-radius:var(--radius)}.ss-primary{background:var(--accent);color:var(--on-accent);border-radius:var(--radius)}.ss-primary:hover{background:#39310C}.ss-primary:active{background:#262008}.ss-primary[aria-disabled=true],button:disabled{background:#D9D4B8;color:#4D4938}:focus-visible{outline:3px solid #514714;outline-offset:3px}select,textarea,input{border:2px solid var(--line);border-radius:var(--radius);color:var(--text);background:white}select:hover,textarea:hover,input:hover{border-color:#292B20}a{text-underline-offset:.2em}[data-tool-output]{overflow-wrap:anywhere;animation:arrive .16s ease-out}@keyframes arrive{from{opacity:.5;transform:translateY(3px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "booking-finder"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&display=swap"],
+  "ogImage": null,
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "预约导航",
+    "links": [
+      {
+        "label": "预约导航",
+        "href": "/"
+      },
+      {
+        "label": "核验方法",
+        "href": "/about/"
+      },
+      {
+        "label": "联系编辑",
+        "href": "/contact/"
+      }
+    ]
+  },
+  {
+    "title": "使用说明",
+    "links": [
+      {
+        "label": "隐私说明",
+        "href": "/privacy/"
+      },
+      {
+        "label": "使用条款",
+        "href": "/terms/"
+      },
+      {
+        "label": "浏览器存储说明",
+        "href": "/cookies/"
+      }
+    ]
+  }
+],
+  "footerNote": "本站独立运营，不代表院方，也不提供诊疗建议。"
+}
