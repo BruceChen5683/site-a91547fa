@@ -1,11 +1,11 @@
 {
-  "title": "帮助欧美患者来华就医｜北京、上海免费预约导航",
-  "description": "帮助欧美患者来华就医：免费查找北京、上海的院方预约和咨询渠道，准备可复制的中英文问题，查看同院备用联系方式。",
-  "h1": "帮助欧美患者来华就医",
-  "heroText": "帮助欧美患者来华就医，为替亲友做行前准备的家属整理北京、上海的官方预约与咨询入口。工具免费，无需注册。",
+  "title": "Hospital appointment contacts in Beijing and Shanghai",
+  "description": "Find official hospital contacts in Beijing and Shanghai and copy an English inquiry to send before you travel.",
+  "h1": "Find a hospital appointment contact in China",
+  "heroText": "Choose your city to find the hospital’s own contact details and a message you can adapt.",
   "ctas": [
     {
-      "label": "查找院方入口",
+      "label": "Find a hospital contact",
       "href": "/#booking-finder",
       "primary": true
     }
@@ -13,39 +13,39 @@
   "sections": [
     {
       "id": "booking-finder",
-      "title": "找对院方入口",
-      "body": "按就诊城市查看已核验的院方记录。预约入口用于发起申请；咨询入口适合先问该找哪个部门。",
+      "title": "Official hospital contacts",
+      "body": "Use an appointment channel to request a visit, or an inquiry channel to find the right department.",
       "items": [
         {
-          "title": "上海：直接查预约方式",
-          "body": "确定想联系和睦家时，查看[上海和睦家预约页](https://shanghai.ufh.com.cn/make-an-appointment?lang=en)。如果院方网站切换过城市，先检查页首是否仍显示上海。"
+          "title": "Shanghai appointment requests",
+          "body": "Check the city on the [Shanghai United Family appointment page](https://shanghai.ufh.com.cn/make-an-appointment?lang=en)."
         },
         {
-          "title": "上海：先问国际患者办公室",
-          "body": "还不知道该由哪个部门受理，可查看[嘉会国际患者服务页](https://www.jiahui.com/en/service/36)，按页面公布的国际患者办公室联系方式发起咨询。"
+          "title": "Shanghai international patient office",
+          "body": "Ask the [Jiahui international patient office](https://www.jiahui.com/en/service/36) which department handles your inquiry."
         },
         {
-          "title": "北京：区分两种入口",
-          "body": "[北京和睦家预约页](https://beijing.ufh.com.cn/make-an-appointment?lang=en)是该机构的预约入口；[北京协和国际医疗门诊说明](https://www.pumch.cn/en/new_service.html)列有预约热线，按语音提示可选择英语。"
+          "title": "Beijing appointment channels",
+          "body": "Use the [Beijing United Family appointment page](https://beijing.ufh.com.cn/make-an-appointment?lang=en) or the [Peking Union outpatient instructions](https://www.pumch.cn/en/new_service.html) for the English hotline."
         },
         {
-          "title": "看核验日期",
-          "body": "下表的日期指核对院方公开网页的日期，不代表已经从境外拨通。想了解如何判断来源，见[预约渠道核验方法](/about/)。"
+          "title": "What the date means",
+          "body": "The date records a website check, not a test call from overseas. Read [how contacts are verified](/about/)."
         }
       ],
       "table": {
-        "caption": "院方公开渠道",
+        "caption": "Hospital-published contacts",
         "columns": [
-          "城市",
-          "机构",
-          "用途"
+          "City",
+          "Hospital",
+          "Purpose"
         ],
         "rows": [
           {
             "cells": [
-              "上海",
-              "上海和睦家",
-              "预约"
+              "Shanghai",
+              "Shanghai United Family Hospital",
+              "Appointment requests"
             ],
             "status": "working",
             "recordKey": "shanghai-ufh",
@@ -57,9 +57,9 @@
           },
           {
             "cells": [
-              "上海",
-              "嘉会",
-              "国际患者咨询"
+              "Shanghai",
+              "Jiahui Health",
+              "International patient inquiries"
             ],
             "status": "working",
             "recordKey": "shanghai-jiahui",
@@ -71,9 +71,9 @@
           },
           {
             "cells": [
-              "北京",
-              "北京和睦家",
-              "预约"
+              "Beijing",
+              "Beijing United Family Hospital",
+              "Appointment requests"
             ],
             "status": "working",
             "recordKey": "beijing-ufh",
@@ -85,9 +85,9 @@
           },
           {
             "cells": [
-              "北京",
-              "北京协和医院",
-              "国际门诊预约说明"
+              "Beijing",
+              "Peking Union Medical College Hospital",
+              "International outpatient appointments"
             ],
             "status": "working",
             "recordKey": "beijing-pumch",
@@ -103,70 +103,70 @@
     },
     {
       "id": "contact-checklist",
-      "title": "第一次联系怎么问",
-      "body": "选定入口后，在浏览器里生成可复制的双语询问清单。家属可用中文核对问题，再把英文部分交给患者。",
+      "title": "Prepare your first inquiry",
+      "body": "Copy the English checklist and adapt it before contacting the hospital.",
       "steps": [
         {
-          "title": "先确认接诊资格",
-          "body": "说明是境外患者，还没启程，是第一次到该院就诊。问该科室是否受理，以及家属能否先问流程、哪些步骤必须由本人完成。这样即使由亲友先联系，医院也知道该按哪种情况答复。"
+          "title": "Check eligibility",
+          "body": "Explain that this is your first visit from overseas. Ask which steps you must complete yourself."
         },
         {
-          "title": "问清预约材料",
-          "body": "问需要何种证件、是否需要翻译件、哪些文件可到场再带。首次咨询先索取材料清单和安全提交方式，不要在本站填写护照号码或上传病历；详见[隐私说明](/privacy/)。"
+          "title": "Ask about documents",
+          "body": "Request a list of documents and a secure way to send them. Do not submit records here. See our [privacy notice](/privacy/)."
         },
         {
-          "title": "说清可以到院的时间",
-          "body": "把可能到院的日期写成完整年月日。若通过电话联系，请对方说明所说时间是否为北京时间；如果某天无法到场，直接给一个备选日期，避免把可出行时间误当作已约时间。"
+          "title": "Give possible dates",
+          "body": "Use full dates and confirm the time zone. Offer an alternative date if your travel plans are flexible."
         },
         {
-          "title": "给院方一个明确的问题",
-          "body": "若已经在官网提交过申请，先说明是追问原申请还是打算另约。请对方告诉你下一步由哪个部门处理，以及可通过什么方式辨认正式确认消息。复制不成功时，可以手动选取清单文字。"
+          "title": "Ask what happens next",
+          "body": "If following up, mention your original request. Ask how to recognize an appointment confirmation."
         }
       ]
     },
     {
       "id": "examples-and-limits",
-      "title": "从联系到确认",
-      "body": "本站不代预约，也不代发信息。有已核验的同院备用联系方式时，结果会一并显示。",
+      "title": "From inquiry to confirmation",
+      "body": "This directory does not book appointments or send messages.",
       "items": [
         {
-          "title": "站点与院方的关系",
-          "body": "本站由站长独立运营，与所列院方无隶属关系，不提供诊疗建议；详见[使用条款](/terms/)。"
+          "title": "Independent directory",
+          "body": "We are not affiliated with these hospitals and do not provide medical advice. See the [terms](/terms/)."
         }
       ],
       "steps": [
         {
-          "title": "上海示例：邮件没回",
-          "body": "家属先发邮件给嘉会国际患者办公室。如果未收到院方回复，可改用同一院方页面列出的国际患者联系电话。接通后先说邮件是哪天发的，再请对方查是否已经受理；不要把重发同一封邮件当作另一条渠道。"
+          "title": "No email reply in Shanghai?",
+          "body": "Call the backup number for Jiahui and give the date of your email."
         },
         {
-          "title": "备用渠道不存在时",
-          "body": "结果会明确显示「暂无已核实的同院备用渠道」。如果行程只限定了城市而没有指定医院，可另看同城记录；那是另一家机构的入口，不是原医院的转接。若原链接失效，可[报告院方链接问题](/contact/)，注明城市、机构和打不开的页面。"
+          "title": "No verified backup?",
+          "body": "Another hospital in the same city is a separate provider, not a transfer desk. [Report a broken link](/contact/)."
         },
         {
-          "title": "北京示例：官网另有预约方式",
-          "body": "如果不方便使用北京协和的热线，可查阅其[外籍患者就医说明](https://www.pumch.cn/en/detail/43295.html)所列的双语应用预约方式（2026-12-11 核对）。如果本人无法按说明完成注册，不要用家属的证件替代患者资料。"
+          "title": "Other options in Beijing",
+          "body": "Check the hospital’s [foreign patient guide](https://www.pumch.cn/en/detail/43295.html) for app registration instructions. Use the patient’s own identification."
         },
         {
-          "title": "拿到确认再安排行程",
-          "body": "收到预约申请回执后，查看它是否给出了实际就诊日期、科室和院区地址。若只写着已收到申请，请继续等候或向院方核对。转告亲友时，保留院方原文和预约编号，不凭机构名称推断该去哪个门诊楼。"
+          "title": "Before booking travel",
+          "body": "Wait for the hospital to confirm the date, department and campus. An acknowledgment is not an appointment."
         }
       ]
     },
     {
       "id": "return-to-finder",
-      "title": "联系前先找院方入口",
-      "body": "[查找院方入口](/#booking-finder)"
+      "title": "Ready to contact a hospital?",
+      "body": "[Find a hospital contact](/#booking-finder)"
     }
   ],
   "faq": [
     {
-      "question": "打算用境外保险，联系时该问什么？",
-      "answer": "先向保险方确认此次就医是否需要预授权，再问院方能否就这份保单直接结算。若不能，问付款后能提供哪些单据，并请保险方确认是否接受这些单据。"
+      "question": "Can I use overseas insurance?",
+      "answer": "Check preauthorization with your insurer."
     },
     {
-      "question": "航班改期了，原来的预约还能用吗？",
-      "answer": "不要按原确认直接顺延。用院方给出的改期途径询问原预约能否保留或须先取消，并请院方重新确认改后的日期。"
+      "question": "What if my flight changes?",
+      "answer": "Ask the hospital to reschedule and confirm the new date."
     }
   ],
   "schema": {
@@ -174,10 +174,10 @@
     "@graph": [
       {
         "@type": "SoftwareApplication",
-        "name": "帮助欧美患者来华就医",
+        "name": "Find a hospital appointment contact in China",
         "url": "https://site.example/",
         "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "网页浏览器",
+        "operatingSystem": "Web browser",
         "offers": {
           "@type": "Offer",
           "price": 0,
@@ -189,18 +189,18 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "打算用境外保险，联系时该问什么？",
+            "name": "Can I use overseas insurance?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "先向保险方确认此次就医是否需要预授权，再问院方能否就这份保单直接结算。若不能，问付款后能提供哪些单据，并请保险方确认是否接受这些单据。"
+              "text": "Check preauthorization with your insurer."
             }
           },
           {
             "@type": "Question",
-            "name": "航班改期了，原来的预约还能用吗？",
+            "name": "What if my flight changes?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "不要按原确认直接顺延。用院方给出的改期途径询问原预约能否保留或须先取消，并请院方重新确认改后的日期。"
+              "text": "Ask the hospital to reschedule and confirm the new date."
             }
           }
         ]

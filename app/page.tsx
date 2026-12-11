@@ -19,5 +19,19 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default async function HomePage() {
   const content = await loadPageContent(homeRoute.contentKey, homeRoute);
-  return <PageRenderer route={homeRoute} content={content} config={siteConfig} />;
+  const labels: Record<string, string> = {
+    '/': 'Hospital finder', '/about/': 'Verification method', '/contact/': 'Contact the editors',
+    '/privacy/': 'Privacy', '/terms/': 'Terms of use', '/cookies/': 'Cookie policy',
+  };
+  const config = {
+    ...siteConfig, language: 'en', brandName: 'China Hospital Navigator', title: content.title ?? content.h1,
+    footerNote: 'Independent directory. Contact the hospital directly to confirm an appointment.',
+    fontLinks: [],
+    nav: siteConfig.nav.map(link => ({...link, label: labels[link.href] ?? link.label})),
+    footerGroups: siteConfig.footerGroups?.map((group, index) => ({
+      ...group, title: index === 0 ? 'Hospital contacts' : 'Site policies',
+      links: group.links.map(link => ({...link, label: labels[link.href] ?? link.label})),
+    })),
+  };
+  return <PageRenderer route={homeRoute} content={content} config={config} />;
 }

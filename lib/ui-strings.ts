@@ -33,6 +33,7 @@ export type UiStrings = Record<UiStringKey, string>;
  * genres are the ones its visitors know. A key left out shows the primary
  * text, which QA reports on that locale's pages. */
 const translations: Record<string, Partial<UiStrings>> = {
+  en: {skipMain: "Skip to main content", menuLabel: "Menu", credit: "Built with ShipSite"},
 };
 
 /** The strings of one language, the primary text filling any key it lacks. */
