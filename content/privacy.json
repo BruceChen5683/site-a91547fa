@@ -8,22 +8,22 @@
     {
       "id": "data-categories",
       "title": "我们收集哪些数据",
-      "body": "本站处理以下类别的数据：What a visitor gives the tool (files, text, settings)（来源：the visitor；用途：to do the job the visitor asked for；保留：only for the request; not kept after it unless the visitor saves it；处理方：the visitor's own browser；法律依据：contract）。超出所述范围的个人数据不会被收集。 为了解哪些页面对访客有用，正式站会以汇总方式统计页面浏览和点击次数。统计不使用 Cookie、不使用访客或会话标识、不读取或写入你设备上的任何存储，各次记录互不关联，也无法关联到你本人；浏览器发送“请勿跟踪”或“全球隐私控制”信号时不会被统计。"
+      "body": "[预约导航](/)只需要城市和院方入口。两项选择用于在当前页面生成中英文询问清单，不会发送给站主。只有提交站务留言时，留言主题、正文及你自愿留下的回复邮箱才会发送给本站。"
     },
     {
       "id": "processors",
-      "title": "数据处理方",
-      "body": "处理这些数据的一方：the visitor's own browser：What a visitor gives the tool (files, text, settings)。除此之外，数据不会提供给其他任何一方。"
+      "title": "谁处理这些信息",
+      "body": "浏览器在本机筛选公开的院方记录。站务留言由本站通过 Cloudflare D1 保存，供站主查看；本站不将留言转交医院。打开院方链接后，院方网站的信息处理以其自身政策为准。"
     },
     {
       "id": "retention",
-      "title": "数据保留",
-      "body": "各类数据的保留期限：What a visitor gives the tool (files, text, settings)：only for the request; not kept after it unless the visitor saves it。期限届满后数据会被删除。"
+      "title": "保留多久",
+      "body": "切换城市会清除上一家医院的选择，关闭页面后本站不会保存清单。你自行复制的文字由你管理。留言保留 90 天，每日清理到期记录。"
     },
     {
       "id": "rights-contact",
-      "title": "你的权利",
-      "body": "你有权了解、更正或要求删除与你相关的数据。通过本站页面提供的联系渠道提出请求，运营者会在合理时限内回应。"
+      "title": "更正与删除",
+      "body": "如需查阅、更正或删除留言，请在[联系编辑](/contact/)中选择隐私相关主题，提供提交日期和能定位留言的简短说明，无需提供证件号码或病历。"
     },
     {
       "id": "non-affiliation",
@@ -32,8 +32,8 @@
     },
     {
       "id": "your-files",
-      "title": "你的文件",
-      "body": "在你设备上运行的处理不会上传任何文件。本站只匿名记录每次处理的概况（如时长、格式、是否成功），不记录文件内容或文件名。"
+      "title": "不要提交患者资料",
+      "body": "导航不提供文件上传，也不需要诊断、检查结果或患者联系方式。请勿在站务留言中填写这些内容；咨询就诊材料时，请直接使用院方公布的渠道。"
     }
   ],
   "schema": {

@@ -20,6 +20,7 @@ const primary = {
  skipMain:'跳至正文', menuLabel:'菜单', credit:'由 ShipSite 构建', faqTitle:'联系院方前的常见问题',
  finderTitle: '找对院方入口', cityLabel:'选择就诊城市', cityEmpty:'请选择城市', channelLabel:'选择院方入口', channelEmpty:'请选择院方入口', needCity:'请先选择城市', needChannel:'请先选择院方入口', copyList:'复制中英文询问清单', copied:'已复制询问清单', manualCopy:'未能自动复制，请选中下方清单并复制。', checked:'核验日期', official:'查看院方说明', fallback:'同院备用渠道', checklist:'中英文询问清单', questionZh:'您好，我想了解贵院的就诊安排。是否接诊从海外前来的患者？首次就诊需要准备哪些材料？是否提供英语服务？请问如何确认预约时间？', questionEn:'Hello, do you accept patients travelling from overseas? Which documents should I prepare for a first visit? Is English-language support available? How can I confirm the appointment time?',
 
+ topic:'留言主题', brokenLink:'纠正入口', missingChannel:'建议补充', privacyRequest:'隐私请求', replyEmail:'你的回复邮箱', message:'留言内容', caution:'不要填写病历、诊断、证件号码或患者联系方式。', send:'提交留言', sending:'正在提交…', sent:'留言已保存，编辑可在收件箱查看。', tooLong:'留言和回复邮箱合计不能超过 1000 字，请缩短后再试。', blank:'请填写留言内容。', retry:'留言未保存，请稍后重试。', limited:'留言次数较多，请在十分钟后再试。', finderLink:'来华就医预约导航', contents:'本页目录',
   // toolStart: "Start",
   // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
 } satisfies Record<string, string>;
