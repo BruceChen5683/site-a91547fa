@@ -228,22 +228,6 @@ function completeJsonLd(
 // The document wrapper is the only thing every generated site shares: head
 // metadata, the inlined stylesheet, the skip link and the runtime client.
 // Luban writes the visible page. There is no composition fallback.
-/**
- * The config a page component receives. A page holding a client component puts
- * every prop it passes into the visitor's HTML, so the whole config shipped on
- * every page: a tool's work order in the studio's language failed "no cjk
- * characters" on Pomodoro's English site, its acceptance answers went with it,
- * and the home weighed 630KB (2026-11-05). Pages render tools from their
- * inputs and output; the work order and samples stay in lib/site-config.json.
- */
-function pageConfig(config: SiteConfig): SiteConfig {
-  return {
-    ...config,
-    toolSpecs: config.toolSpecs?.map((spec) => ({ ...spec, jtbd: spec.title, acceptance: [] })),
-    ...(config.runtimeRequirements ? { runtimeRequirements: { ...config.runtimeRequirements, toolPromises: [] } as SiteConfig["runtimeRequirements"] } : {}),
-  };
-}
-
 export function PageRenderer({ route, content, config, locale }: { route: Route; content: PageContent; config: SiteConfig; locale?: SiteLocale }) {
   const canonicalPath = config.routes.find((r) => r.path === route.path)?.canonical ?? route.path;
   const canonical = absoluteSiteUrl(canonicalPath);
@@ -424,7 +408,7 @@ export function PageRenderer({ route, content, config, locale }: { route: Route;
         {/* Nothing is stamped around the page: the skip link, the preview
             notice, sign-in, checkout, analytics and ads are the site's own
             code (owner 2026-11-20); QA measures each outcome. */}
-        {NativeInterior ? <NativeInterior route={route} content={content} config={pageConfig(renderConfig)} /> : null}
+        {NativeInterior ? <NativeInterior route={route} content={content} config={renderConfig} /> : null}
       </body>
     </html>
   );

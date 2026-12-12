@@ -4,3 +4,5 @@ export const hospitals = [
  {city:'Beijing',id:'beijing-ufh',name:'Beijing United Family appointments',purpose:'Email the published appointment address and wait for confirmation from the hospital.',contact:'4008919191@ufh.com.cn',href:'mailto:4008919191@ufh.com.cn',backup:'(010) 5927 7000',phone:'tel:01059277000',source:'https://beijing.ufh.com.cn/make-an-appointment?lang=en'},
  {city:'Beijing',id:'beijing-pumch',name:'Peking Union international clinic booking guide',purpose:'Call the international patient hotline and press 2 for English.',contact:'+86-10-69156699',href:'tel:+861069156699',backup:'No verified alternative at this hospital',phone:'',source:'https://www.pumch.cn/en/new_service.html'}
 ];
+
+export const cities: Record<string,string> = {'上海':'Shanghai','北京':'Beijing'};

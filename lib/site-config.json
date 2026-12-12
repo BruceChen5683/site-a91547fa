@@ -1,7 +1,7 @@
 {
   "title": "帮助欧美患者来华就医",
   "description": "Find official hospital contacts in Beijing and Shanghai and copy questions to ask before travelling for care in China.",
-  "brandName": "帮助欧美患者来华就医",
+  "brandName": "China Hospital Guide",
   "domain": "site-a91547fa.shipsite-preview.dev",
   "language": "en",
   "locales": [],
@@ -13,7 +13,7 @@
       "description": "帮助欧美患者来华就医：免费查找北京、上海的院方预约和咨询渠道，准备可复制的中英文问题，查看同院备用联系方式。",
       "index": true,
       "canonical": "/",
-      "navLabel": "预约导航",
+      "navLabel": "Hospital finder",
       "role": "home",
       "routeArchetype": "home_tool",
       "indexPolicy": "index",
@@ -51,7 +51,7 @@
       "description": "了解院方预约入口按什么范围核对，以及如何读懂导航结果。",
       "index": false,
       "canonical": "/about/",
-      "navLabel": "核验方法",
+      "navLabel": "Verification method",
       "role": "about",
       "routeArchetype": "article_guide",
       "indexPolicy": "noindex",
@@ -79,7 +79,7 @@
       "description": "用留言表单反馈预约入口错误、缺漏或隐私问题。",
       "index": false,
       "canonical": "/contact/",
-      "navLabel": "联系编辑",
+      "navLabel": "Contact the editors",
       "role": "contact",
       "routeArchetype": "article_guide",
       "indexPolicy": "noindex",
@@ -107,7 +107,7 @@
       "description": "了解使用预约导航、给站主留言和访问院方渠道时的信息处理。",
       "index": false,
       "canonical": "/privacy/",
-      "navLabel": "隐私说明",
+      "navLabel": "Privacy",
       "role": "legal",
       "routeArchetype": "legal",
       "indexPolicy": "noindex",
@@ -135,7 +135,7 @@
       "description": "查看预约导航的用途、预约确认规则和使用要求。",
       "index": false,
       "canonical": "/terms/",
-      "navLabel": "使用条款",
+      "navLabel": "Terms of use",
       "role": "legal",
       "routeArchetype": "legal",
       "indexPolicy": "noindex",
@@ -163,7 +163,7 @@
       "description": "了解如何查看和清除预约导航的浏览器存储，以及打开院方网站后应在哪里查看相关设置。",
       "index": false,
       "canonical": "/https://site.example/cookies/",
-      "navLabel": "帮助欧美患者来华就医｜浏览器存储说明",
+      "navLabel": "Cookie policy",
       "routeArchetype": "legal",
       "indexPolicy": "noindex",
       "routeCompositionRequired": true,
@@ -494,53 +494,53 @@
   "toolSpecs": [
     {
       "id": "booking-finder",
-      "title": "查找院方入口",
-      "jtbd": "根据用户选择的城市筛选并显示已核验的院方预约和咨询记录，再为用户选中的入口生成可复制的中英文询问清单，并显示已核验的同院备用联系路径；如无该路径，则明确提示暂无已核实的同院备用渠道。",
+      "title": "Find a hospital contact",
+      "jtbd": "Filter verified hospital contacts by city and prepare a checklist for the selected contact, including any verified alternative at the same hospital.",
       "inputs": [
         {
           "id": "city",
           "kind": "select",
-          "label": "选择就诊城市",
+          "label": "City",
           "required": true,
           "options": [
             {
               "value": "上海",
-              "label": "上海"
+              "label": "Shanghai"
             },
             {
               "value": "北京",
-              "label": "北京"
+              "label": "Beijing"
             }
           ]
         },
         {
           "id": "channel",
           "kind": "select",
-          "label": "选择院方入口",
+          "label": "Hospital contact",
           "required": true,
           "options": [
             {
               "value": "shanghai-jiahui",
-              "label": "嘉会国际患者咨询"
+              "label": "Jiahui international patient inquiries"
             },
             {
               "value": "shanghai-ufh",
-              "label": "上海和睦家预约"
+              "label": "Shanghai United Family appointments"
             },
             {
               "value": "beijing-ufh",
-              "label": "北京和睦家预约"
+              "label": "Beijing United Family appointments"
             },
             {
               "value": "beijing-pumch",
-              "label": "北京协和国际门诊预约说明"
+              "label": "Peking Union international clinic booking guide"
             }
           ]
         }
       ],
       "output": {
-        "label": "中英文询问清单",
-        "description": "按城市限选入口；呈现机构、用途、出处、核验日、双语问题和已核实的同院备用路径；可复制或手动选取。"
+        "label": "English inquiry checklist",
+        "description": "Hospital, contact purpose, official source, verification date, questions and same-hospital alternative."
       },
       "acceptance": [
         {
@@ -552,7 +552,7 @@
           "expect": [
             {
               "kind": "contains",
-              "value": "嘉会"
+              "value": "Jiahui"
             },
             {
               "kind": "contains",
@@ -577,7 +577,7 @@
           "expect": [
             {
               "kind": "contains",
-              "value": "北京和睦家"
+              "value": "Beijing United Family"
             },
             {
               "kind": "contains",
@@ -589,14 +589,14 @@
             },
             {
               "kind": "not-contains",
-              "value": "嘉会"
+              "value": "Jiahui"
             }
           ]
         }
       ],
       "execution": "client",
       "privacy": "in-browser",
-      "privacyNote": "在浏览器筛选随站发布的公开记录，不传送选择或清单。"
+      "privacyNote": "Selections and checklists stay in your browser."
     }
   ],
   "runtimeRequirements": {
@@ -705,35 +705,35 @@
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
     {
-      "title": "预约导航",
+      "title": "Hospital guide",
       "links": [
         {
-          "label": "预约导航",
+          "label": "Hospital finder",
           "href": "/"
         },
         {
-          "label": "核验方法",
+          "label": "Verification method",
           "href": "/about/"
         },
         {
-          "label": "联系编辑",
+          "label": "Contact the editors",
           "href": "/contact/"
         }
       ]
     },
     {
-      "title": "使用说明",
+      "title": "Site policies",
       "links": [
         {
-          "label": "隐私说明",
+          "label": "Privacy",
           "href": "/privacy/"
         },
         {
-          "label": "使用条款",
+          "label": "Terms of use",
           "href": "/terms/"
         },
         {
-          "label": "浏览器存储说明",
+          "label": "Cookie policy",
           "href": "/cookies/"
         }
       ]
