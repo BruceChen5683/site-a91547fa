@@ -5,6 +5,8 @@
 // the site's recipe sheet. app/frame.css (the platform's layout kit: the page's
 // lines, spacing and type scale) comes first, so the site's own sheet wins on
 // every look.
+import "@fontsource/lxgw-wenkai-tc/latin-400.css";
+import "@fontsource/lxgw-wenkai-tc/latin-700.css";
 import "./frame.css";
 import "./globals.css";
 
