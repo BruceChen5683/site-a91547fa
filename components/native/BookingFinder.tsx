@@ -47,10 +47,13 @@ export function BookingFinder({t}:{t:UiStrings}) {
     if(version===revision.current)notify(copied?t.copied:t.manualCopy);
   }
 
-  const input=<form name="booking-finder" aria-labelledby="finder-title" noValidate onSubmit={event=>{
-    event.preventDefault();submit(true);
-    if(error)event.currentTarget.querySelector<HTMLElement>(city?'select':'input')?.focus();
-  }}>
+  const controls=useRef<HTMLDivElement>(null);
+  function lookup(){
+    submit(true);
+    if(error)controls.current?.querySelector<HTMLElement>(city?'select':'input')?.focus();
+  }
+
+  const input=<div ref={controls} role="group" aria-labelledby="finder-title">
     <h2 id="finder-title">{t.finderTitle}</h2>
     <Fields>
       <fieldset className="city-options" id="city">
@@ -67,11 +70,13 @@ export function BookingFinder({t}:{t:UiStrings}) {
         </select>
       </Field>
     </Fields>
-    <button className="ss-primary" type="submit" data-tool-run="booking-finder" data-jtbd-action="booking-finder">Find contacts</button>
+    <button className="ss-primary" type="button" onClick={lookup} aria-controls="booking-results" data-tool-run="booking-finder" data-jtbd-action="booking-finder">Find contacts</button>
     {submitted && error && <p role="alert">{error}</p>}
-  </form>;
+  </div>;
 
-  const result=h?<article key={h.id} data-tool-output="booking-finder" data-state="ready" className="contact-slip">
+  const result=<section id="booking-results" aria-label="Hospital contacts" aria-live="polite"
+    data-tool-output="booking-finder" data-state={state==='success'?'ready':state}>
+    {h?<article key={h.id} className="contact-slip">
     <h3>{h.name}</h3><p>{h.purpose}</p><a href={h.href}>{h.contact}</a>
     <p>{t.fallback}: {h.phone?<a href={h.phone}>{h.backup}</a>:h.backup}</p>
     <p className="provenance"><a href={h.source}>{t.official}</a> · {t.checked} <time>2026-12-11</time></p>
@@ -79,13 +84,14 @@ export function BookingFinder({t}:{t:UiStrings}) {
     <textarea ref={txt} id="questions" value={text} onChange={e=>edit(e.target.value)} rows={4}/>
     <button type="button" className="copy-list" onClick={copy}>{t.copyList}</button>
     {notice&&<p role="status">{notice}</p>}
-  </article>:submitted&&!error?<article className="contact-slip" data-tool-output="booking-finder" data-state="ready" aria-live="polite">
+  </article>:submitted&&!error?<article className="contact-slip">
     <h3>{cities[city]} hospital contacts</h3>
     {matches.map(record=><section key={record.id}>
       <h4>{record.name}</h4><p>{record.purpose}</p><a href={record.href}>{record.contact}</a>
     </section>)}
     <p>Choose a hospital contact above for the inquiry checklist.</p>
-  </article>:undefined;
+  </article>:<p>Choose a city to list hospital contacts, or select a hospital for an editable inquiry checklist.</p>}
+  </section>;
   return <div data-capability="booking-finder" data-operation="booking-finder" data-state={state}>
     <ToolFrame id="booking-finder" label={t.finderTitle} state={state} error={submitted?error:undefined} input={input} result={result}/>
   </div>;
