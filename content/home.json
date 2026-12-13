@@ -140,8 +140,8 @@
       ],
       "steps": [
         {
-          "title": "Shanghai: if your email goes unanswered",
-          "body": "If Jiahui’s international patient office has not replied, try the international patient telephone number on the same official page. Give the date of your email and ask whether it was received. Resending the same email is not a different contact route."
+          "title": "Shanghai: your first email to Jiahui",
+          "body": "“Hello, I’d like to book an appointment with [department] on one of these dates: [dates]. I can’t take phone calls. Could you please reply by email with the next steps? Thank you.”\n\n**For scheduled calls,** replace the two sentences about calls and email with: “I can only take calls during [hours] [time zone] by prior arrangement, so please email me to confirm a time first.”\n\n**If Jiahui’s international patient office has not replied** and you can make a call, try the international patient telephone number on the same official page. Give the date of your email and ask whether it was received. Resending the same email is not a different contact route."
         },
         {
           "title": "When no alternative is verified",
