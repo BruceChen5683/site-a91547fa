@@ -517,7 +517,7 @@
           "id": "channel",
           "kind": "select",
           "label": "Hospital contact",
-          "required": true,
+          "required": false,
           "options": [
             {
               "value": "shanghai-jiahui",
@@ -601,7 +601,7 @@
   ],
   "runtimeRequirements": {
     "requiresCapability": true,
-    "requiredCapabilityOperations": [],
+    "requiredCapabilityOperations": ["booking-finder"],
     "toolPromises": [
       "根据用户选择的城市筛选并显示已核验的院方预约和咨询记录，再为用户选中的入口生成可复制的中英文询问清单，并显示已核验的同院备用联系路径；如无该路径，则明确提示暂无已核实的同院备用渠道。"
     ],
