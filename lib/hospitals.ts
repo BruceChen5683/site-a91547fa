@@ -6,3 +6,14 @@ export const hospitals = [
 ];
 
 export const cities: Record<string,string> = {'上海':'Shanghai','北京':'Beijing'};
+
+import type {UiStrings} from './ui-strings';
+
+export function findBookingContacts(city: string, channel: string, t: UiStrings) {
+  const name = Object.hasOwn(cities, city) ? cities[city] : undefined;
+  const matches = hospitals.filter(record => record.city === name);
+  const h = matches.find(record => record.id === channel);
+  const error = !matches.length ? t.needCity : channel && !h ? t.needChannel : '';
+  const checklist = h ? `${h.city} | ${h.name}\n${h.contact}\n\n${h.id==='shanghai-jiahui'?'I would like to ask about arranging a first outpatient visit':'I would like to request a first outpatient appointment'} for [reason for the visit]. Please reply by email. If a call is needed, I am available on [date] from [start time] to [end time] in [time zone].\n\n${t.questionEn}\n\n${t.fallback}: ${h.backup}\n${t.checked}: 2026-12-11\n${h.source}` : '';
+  return {matches, hospital: h, checklist, error};
+}
