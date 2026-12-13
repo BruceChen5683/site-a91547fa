@@ -1,6 +1,6 @@
 {
-  "title": "Beijing and Shanghai hospital contacts | China Hospital Guide",
-  "description": "Find official booking and inquiry contacts in Beijing and Shanghai, copy questions for the hospital and check for another contact at the same institution.",
+  "title": "Beijing and Shanghai Hospitals: Booking and Inquiry Contacts",
+  "description": "Find official hospital contacts to request an appointment or ask which department to see. Copy English questions for yourself or a family member.",
   "h1": "China Hospital Guide",
   "heroText": "If you are travelling from Europe or North America for care in China, or helping a family member prepare, find official booking and inquiry contacts in Beijing and Shanghai. The finder is free and requires no registration.",
   "ctas": [
@@ -26,7 +26,11 @@
         },
         {
           "title": "Beijing: compare booking channels",
-          "body": "Use the [Beijing United Family appointment page](https://beijing.ufh.com.cn/make-an-appointment?lang=en) for that hospital. The [Peking Union Medical College Hospital international clinic guide](https://www.pumch.cn/en/new_service.html) lists a hotline with an English voice option."
+          "body": "For Beijing United Family, use its [appointment request page](https://beijing.ufh.com.cn/make-an-appointment?lang=en). For Peking Union Medical College Hospital, choose Beijing and that hospital in the finder to see the [international clinic booking guide](https://www.pumch.cn/en/new_service.html) and contact options."
+        },
+        {
+          "title": "Does an English phone menu mean I can see a doctor in English?",
+          "body": "No. The Peking Union Medical College Hospital guide lists an English voice option for the hotline. That tells you about the menu, not the language of your visit. Before you travel, ask the clinic: “Can the doctor see me in English on my appointment date? If not, can I arrange an interpreter in advance?”"
         },
         {
           "title": "Read the verification date",
@@ -127,7 +131,7 @@
     {
       "id": "examples-and-limits",
       "title": "From inquiry to confirmation",
-      "body": "We neither book appointments nor send messages on your behalf. Where verified, a second contact at the same hospital appears in your result.",
+      "body": "We neither book appointments nor send messages on your behalf.",
       "items": [
         {
           "title": "Our relationship to hospitals",
