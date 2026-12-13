@@ -35,6 +35,7 @@ const primary = {
   "official": "Official hospital guidance",
   "fallback": "Alternative at the same hospital",
   "checklist": "Your inquiry checklist",
+  "hospitalTranslation": "您好，我正准备来华就医。请问贵院接诊从海外前来的患者吗？\n初诊需要准备哪些材料？\n是否提供英语服务？\n贵院会如何确认我的预约时间？",
   "questionEn": "Hello, I am preparing for care in China. Do you accept patients travelling from overseas?\nWhich documents should I prepare for my first visit?\nIs English-language support available?\nHow will you confirm my appointment time?",
   "topic": "Message topic",
   "brokenLink": "Correct a listing",

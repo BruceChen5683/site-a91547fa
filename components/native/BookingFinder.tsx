@@ -18,6 +18,7 @@ export function BookingFinder({t}:{t:UiStrings}) {
   const matches=hospitals.filter(row=>resultData?.table?.rows.some(item=>item.recordKey===row.id));
   const h=id?matches[0]:undefined;
   const text=draft??resultData?.text??'';
+  const bilingual=text+'\n\n'+t.hospitalTranslation;
   const state=resultData?.status==='empty'?'error':resultData?.status??'idle';
   const error=state==='error'?(resultData?.message??booking.states.empty):undefined;
   const controls=useRef<HTMLFormElement>(null);
@@ -55,11 +56,16 @@ export function BookingFinder({t}:{t:UiStrings}) {
   async function copy(){
     const version=revision.current;
     let copied=false;
-    try{await navigator.clipboard.writeText(text);copied=true;}
+    try{await navigator.clipboard.writeText(bilingual);copied=true;}
     catch{
       if(version!==revision.current)return;
-      txt.current?.focus();txt.current?.select();
-      try{copied=document.execCommand('copy');}catch{/* Leave selected for manual copying. */}
+      const field=txt.current;
+      if(!field)return;
+      field.value=bilingual;
+      field.focus();field.select();
+      try{copied=document.execCommand('copy');}catch{/* The download still contains both languages. */}
+      field.value=text;
+      if(!copied)field.select();
     }
     if(copied)track('export');
     if(version===revision.current)notify(copied?t.copied:t.manualCopy);
@@ -73,7 +79,7 @@ export function BookingFinder({t}:{t:UiStrings}) {
         <legend>{t.cityLabel}</legend>
         {Object.entries(cities).map(([value,label])=><label key={value}>
           <input type="radio" name="city" required aria-invalid={!!error&&!city} aria-describedby={error&&!city?"booking-error":undefined} data-tool-input="city" value={value} checked={city===value}
-            onChange={()=>{track('task_start');setCity(value);changeChannel('');}}/>{label}
+            onChange={()=>{track('task_start');setCity(value);changeChannel('');void lookup(value,'');}}/>{label}
         </label>)}
       </fieldset>
       <Field label={t.channelLabel} htmlFor="channel">
@@ -95,7 +101,9 @@ export function BookingFinder({t}:{t:UiStrings}) {
     <p className="provenance"><a href={h.source}>{t.official}</a> · {t.checked} <time>{resultData?.table?.lastCheckedAt}</time></p>
     <label htmlFor="questions">{t.checklist}</label>
     <textarea ref={txt} id="questions" value={text} onChange={e=>edit(e.target.value)} rows={4}/>
+    <p>Copy or download includes a Chinese translation of the standard questions.</p>
     <button type="button" className="copy-list" onClick={copy}>{t.copyList}</button>
+    <p><a data-shipsite-export="txt" download={`${h.id}-inquiry.txt`} href={`data:text/plain;charset=utf-8,${encodeURIComponent(bilingual)}`}>Download checklist (.txt)</a></p>
     {notice&&<p role="status">{notice}</p>}
   </article>:state==='success'?<article className="contact-slip">
     <h3>{cities[city]} hospital contacts</h3>
