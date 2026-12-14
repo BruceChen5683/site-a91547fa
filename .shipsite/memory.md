@@ -17,8 +17,8 @@ _(none yet)_
 _(none yet)_
 
 ## Open issues
-- 2026-12-12 · QA keeps finding: product-readiness: no executable capability surface — why: it blocked 4 QA rounds; fix its cause, and check an earlier fix did not bring it back [seen 4×] (from run_8091f045-60c-infra-qa)
-- 2026-12-12 · QA keeps finding: product-readiness: the tool route / renders no interactive control at all (measured on the exported page, not on the contract); the exported page must carry a working tool surface a visitor can operate  — why: it blocked 4 QA rounds; fix its cause, and check an earlier fix did not bring it back [seen 4×] (from run_8091f045-60c-infra-qa)
+- 2026-12-13 · QA keeps finding: product-readiness: no executable capability surface — why: it blocked 5 QA rounds; fix its cause, and check an earlier fix did not bring it back [seen 5×] (from run_58407392-314-infra-qa)
+- 2026-12-13 · QA keeps finding: product-readiness: the tool route / renders no interactive control at all (measured on the exported page, not on the contract); the exported page must carry a working tool surface a visitor can operate  — why: it blocked 5 QA rounds; fix its cause, and check an earlier fix did not bring it back [seen 5×] (from run_983645a2-1e0-infra-qa)
 - 2026-12-12 · QA keeps finding: real-use-blocked:booking-finder: 合法输入下主按钮被置灰、拦死: the main button "Choose a city first" stayed greyed out 120.3 s after its inputs was loaded, with nothing working, in Chromium — why: it blocked 2 QA rounds; fix its cause, and check an earlier fix did not bring it back [seen 2×] (from run_ddc0271e-137-infra-qa)
 
 ## Lessons
