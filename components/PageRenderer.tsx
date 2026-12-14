@@ -313,7 +313,7 @@ export function PageRenderer({ route, content, config, locale }: { route: Route;
     "@context": "https://schema.org",
     "@type": "WebSite",
     "@id": `${homeUrl}#website`,
-    name: config.title || config.brandName,
+    name: config.brandName || config.title,
     description: config.description,
     url: homeUrl,
     publisher: { "@id": `${homeUrl}#organization` },
