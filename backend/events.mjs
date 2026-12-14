@@ -14,6 +14,7 @@ export async function recordEvent(request, env) {
   if (count >= 90) return new Response(null,{status:429});
   visits.set(key,{minute,count:count+1});
   const props = {};
+  if (data.name === 'page_view' && data.props?.entrance === true) props.entrance = true;
   for (const [k,v] of Object.entries(data.props || {})) if (['tool','tool_id','attempt_id','method','action','intent','duration_ms','error_code'].includes(k) && (typeof v === 'number' || typeof v === 'string' && /^[a-zA-Z0-9_-]{1,80}$/.test(v))) props[k]=v;
   const id = 'evt_'+crypto.randomUUID().replaceAll('-','').slice(0,16);
   const insert = () => env.DB.prepare("INSERT INTO shipsite_events(id,name,path,props,occurred_at,sid) VALUES(?,?,?,?,?,'')").bind(id,data.name,data.path,JSON.stringify(props),new Date().toISOString()).run();
