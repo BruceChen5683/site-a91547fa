@@ -124,7 +124,7 @@
         },
         {
           "title": "Ask for a clear next step",
-          "body": "If you already submitted a request, say whether you are following up or seeking a different appointment. Ask which department will handle it and how to recognize a formal confirmation. If copying fails, select the checklist text manually."
+          "body": "[Choose your city and hospital](#booking-finder) to find the hospital’s official booking or inquiry channel. Adapt this first message to send there. Omit the last sentence if you don’t want a callback.\n\n“Hello, I’m travelling to China and would like to request a first outpatient appointment for [reason for the visit]. Could you tell me how to book? Please reply in writing by email, as I may miss calls while I’m abroad. If a call is needed, I’m available on [date] from [start time] to [end time] in [time zone].”\n\nIf you already submitted a request, say whether you are following up or seeking a different appointment. Ask which department will handle it and how to recognize a formal confirmation. If copying fails, select the checklist text manually."
         }
       ]
     },
