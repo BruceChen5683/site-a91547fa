@@ -106,6 +106,21 @@
       }
     },
     {
+      "id": "shanghai-family",
+      "title": "Helping a family member in Shanghai: ask or book?",
+      "body": "If your relative is travelling to China and needs help choosing a department, start with an inquiry. If they already know which clinic they want to visit, request an appointment.\nIn the [hospital finder](/#booking-finder), select **Shanghai**, choose the hospital and click **Find contacts**. You’ll see the official inquiry or booking route and can review and copy the English questions. Adapt the opening to explain who you’re helping."
+    },
+    {
+      "id": "jiahui-department",
+      "title": "At Jiahui, which department should we contact?",
+      "body": "Choose **Jiahui international patient inquiries** to email the international patient office. This is an inquiry, not a booking.\n“I'm helping my father arrange his first visit from Canada. Which department should we contact for a follow-up after knee surgery? Can I make the arrangements for him, or does he need to contact you directly?”"
+    },
+    {
+      "id": "shanghai-united-family-visit",
+      "title": "At Shanghai United Family, how do we request a visit?",
+      "body": "Choose **Shanghai United Family appointments** and follow the hospital’s English guide to request a visit by email. Wait for the hospital to confirm the appointment before making travel plans.\n“My mother will be in Shanghai from 12 to 16 May. May I request a dermatology appointment on her behalf? What consent do you need from her, and how will she receive confirmation of the time and location?”"
+    },
+    {
       "id": "contact-checklist",
       "title": "What to ask before you travel",
       "body": "After choosing a hospital contact, generate a checklist in your browser. You or a family member can review the questions, then copy the English text to adapt for your inquiry.",
