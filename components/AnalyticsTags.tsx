@@ -23,7 +23,8 @@ let installed = false;
 export default function AnalyticsTags() {
   useEffect(() => {
     if (process.env.NEXT_PUBLIC_BUILD_ENV !== "production" || installed) return;
-    const tags: Tags | undefined = siteConfig.analyticsTags;
+    // The key may be absent until the owner connects a provider.
+    const tags = (siteConfig as { analyticsTags?: Tags }).analyticsTags;
     if (!tags) return;
     installed = true;
     function load(src: string, attributes: Record<string, string> = {}) {
