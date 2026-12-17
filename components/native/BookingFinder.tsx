@@ -47,7 +47,7 @@ export function BookingFinder({t}:{t:UiStrings}) {
     if(version===revision.current)notify(copied?t.copied:t.manualCopy);
   }
 
-  const input=<form name="booking-finder" aria-labelledby="finder-title" noValidate onSubmit={event=>{
+  const input=<form className="ss-flow" name="booking-finder" aria-labelledby="finder-title" noValidate onSubmit={event=>{
     event.preventDefault();submit(true);
     if(error)event.currentTarget.querySelector<HTMLElement>(city?'select':'input')?.focus();
   }}>
