@@ -2,7 +2,7 @@
   "title": "Beijing and Shanghai Hospitals: Booking and Inquiry Contacts",
   "description": "Find official hospital contacts to request an appointment or ask which department to see. Copy English questions for yourself or a family member.",
   "h1": "China Hospital Guide",
-  "heroText": "Choose a city to find a hospital contact for yourself or a family member.",
+  "heroText": "Choose a city and hospital to request a visit in English.",
   "ctas": [
     {
       "label": "Find a hospital contact",
@@ -128,7 +128,7 @@
     {
       "id": "shanghai-united-family-visit",
       "title": "At Shanghai United Family, how do we request a visit?",
-      "body": "Choose **Shanghai United Family appointments** and follow the hospital’s English guide to request a visit by email. Wait for the hospital to confirm the appointment before making travel plans.\n“My mother will be in Shanghai from 12 to 16 May. May I request a dermatology appointment on her behalf? What consent do you need from her, and how will she receive confirmation of the time and location?”"
+      "body": "For an international clinic visit in Shanghai, choose **Shanghai United Family appointments** and follow the hospital’s English guide to request a visit by email. Wait for the hospital to confirm the appointment before making travel plans.\n“My mother will be in Shanghai from 12 to 16 May. May I request a dermatology appointment on her behalf? What consent do you need from her, and how will she receive confirmation of the time and location?”"
     },
     {
       "id": "contact-checklist",

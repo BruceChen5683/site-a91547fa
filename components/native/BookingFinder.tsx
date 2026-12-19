@@ -35,15 +35,15 @@ export function BookingFinder({t}:{t:UiStrings}) {
     track('task_complete');
   }
   useEffect(()=>{
-    function preset(){
-      changeChannel('shanghai-jiahui');
+    function preset(event:Event){
+      changeChannel((event as CustomEvent<string>).detail);
       requestAnimationFrame(()=>{
         document.getElementById('channel')?.focus({preventScroll:true});
         document.getElementById('booking-finder')?.scrollIntoView({block:'start'});
       });
     }
-    window.addEventListener('find-jiahui',preset);
-    return ()=>window.removeEventListener('find-jiahui',preset);
+    window.addEventListener('find-hospital',preset);
+    return ()=>window.removeEventListener('find-hospital',preset);
   },[city]);
   async function copy(){
     const version=revision.current;
@@ -102,6 +102,6 @@ export function BookingFinder({t}:{t:UiStrings}) {
   </div>;
 }
 
-export function JiahuiShortcut(){
-  return <button type="button" className="copy-list" onClick={()=>window.dispatchEvent(new Event('find-jiahui'))}>Find Jiahui’s international patient contact</button>;
+export function HospitalShortcut({channel,label}:{channel:string;label:string}){
+  return <button type="button" className="copy-list" onClick={()=>window.dispatchEvent(new CustomEvent('find-hospital',{detail:channel}))}>{label}</button>;
 }
