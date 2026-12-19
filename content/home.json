@@ -2,7 +2,7 @@
   "title": "Beijing and Shanghai Hospitals: Booking and Inquiry Contacts",
   "description": "Find official hospital contacts to request an appointment or ask which department to see. Copy English questions for yourself or a family member.",
   "h1": "China Hospital Guide",
-  "heroText": "If you are travelling from Europe or North America for care in China, or helping a family member prepare, find official booking and inquiry contacts in Beijing and Shanghai. The finder is free and requires no registration.",
+  "heroText": "Choose a city to find a hospital contact for yourself or a family member.",
   "ctas": [
     {
       "label": "Find a hospital contact",
@@ -22,7 +22,7 @@
         },
         {
           "title": "Shanghai: ask the international patient office",
-          "body": "Not sure which department to see? In the [hospital finder](/#booking-finder), select Shanghai and choose Jiahui’s international patient inquiry option. On Jiahui’s website, look for [International Patient Services](https://www.jiahui.com/en/service/36) to ask which department to contact. Use Online Booking only when you’re ready to request an appointment."
+          "body": "Ask [Jiahui’s international patient office](https://www.jiahui.com/en/contact/) which department to contact. Use Online Booking only when you’re ready to request an appointment."
         },
         {
           "title": "Beijing: compare booking channels",
@@ -75,7 +75,7 @@
               "ev_028"
             ],
             "observedAt": "2026-12-11",
-            "sourceUrl": "https://www.jiahui.com/en/service/36"
+            "sourceUrl": "https://www.jiahui.com/en/contact/"
           },
           {
             "cells": [
@@ -112,12 +112,18 @@
     {
       "id": "shanghai-family",
       "title": "Helping a family member in Shanghai: ask or book?",
-      "body": "If your relative is travelling to China and needs help choosing a department, start with an inquiry. If they already know which clinic they want to visit, request an appointment.\nIn the [hospital finder](/#booking-finder), select **Shanghai**, choose the hospital and click **Find contacts**. You’ll see the official inquiry or booking route and can review and copy the English questions. Adapt the opening to explain who you’re helping."
+      "body": "Helping someone from Europe or North America arrange care in China? If you already know the department, ask the international clinic in Shanghai how to request an appointment in English. Otherwise, ask the hospital which department to contact first. The finder is free and requires no registration."
     },
     {
       "id": "jiahui-department",
       "title": "At Jiahui, which department should we contact?",
-      "body": "Choose **Jiahui international patient inquiries** to email the international patient office. This is an inquiry, not a booking.\n“I'm helping my father arrange his first visit from Canada. Which department should we contact for a follow-up after knee surgery? Can I make the arrangements for him, or does he need to contact you directly?”"
+      "body": "Email [internationaloffice@jiahui.com](mailto:internationaloffice@jiahui.com) for department guidance, not to book an appointment. Verify the address under international patient services on [Jiahui’s official contact page](https://www.jiahui.com/en/contact/), not under general inquiries.",
+      "items": [
+        {
+          "title": "Which department should my family member contact?",
+          "body": "“I’m helping my father arrange his first visit from Canada. Which department should we contact for a follow-up after knee surgery? Can I request an appointment on his behalf, or does he need to contact you directly?”"
+        }
+      ]
     },
     {
       "id": "shanghai-united-family-visit",

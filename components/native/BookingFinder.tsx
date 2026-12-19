@@ -1,5 +1,5 @@
 'use client';
-import {useRef, useState} from 'react';
+import {useEffect, useRef, useState} from 'react';
 import {ToolFrame, Fields, Field} from '../Layout';
 import {track} from '../../lib/shipsite-events';
 import {cities, hospitals, findBookingContacts} from '../../lib/hospitals';
@@ -24,9 +24,9 @@ export function BookingFinder({t}:{t:UiStrings}) {
     edit(null);
     setId(channel);
     submit(false);
-    const record=(city?matches:hospitals).find(row=>row.id===channel);
+    const record=hospitals.find(row=>row.id===channel);
     if(!record)return;
-    if(!city){
+    if(cities[city]!==record.city){
       const key=Object.keys(cities).find(value=>cities[value]===record.city);
       if(!key)return;
       track('task_start');
@@ -34,6 +34,17 @@ export function BookingFinder({t}:{t:UiStrings}) {
     }
     track('task_complete');
   }
+  useEffect(()=>{
+    function preset(){
+      changeChannel('shanghai-jiahui');
+      requestAnimationFrame(()=>{
+        document.getElementById('channel')?.focus({preventScroll:true});
+        document.getElementById('booking-finder')?.scrollIntoView({block:'start'});
+      });
+    }
+    window.addEventListener('find-jiahui',preset);
+    return ()=>window.removeEventListener('find-jiahui',preset);
+  },[city]);
   async function copy(){
     const version=revision.current;
     let copied=false;
@@ -89,4 +100,8 @@ export function BookingFinder({t}:{t:UiStrings}) {
   return <div data-capability="booking-finder" data-operation="booking-finder" data-state={state}>
     <ToolFrame id="booking-finder" label={t.finderTitle} state={state} error={submitted?error:undefined} input={input} result={result}/>
   </div>;
+}
+
+export function JiahuiShortcut(){
+  return <button type="button" className="copy-list" onClick={()=>window.dispatchEvent(new Event('find-jiahui'))}>Find Jiahui’s international patient contact</button>;
 }
