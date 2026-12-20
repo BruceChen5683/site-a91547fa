@@ -1,7 +1,9 @@
 import type {PageSection} from '../../lib/content';
+import {HospitalShortcut} from './BookingFinder';
 export function Inline({text}:{text:string}) {
  return <>{text.split(/(\[[^\]]+\]\([^)]+\)|\*\*[^*]+\*\*)/g).map((part,i)=>{
   const link=part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+  if(link?.[2]==='/#booking-finder:beijing-pumch') return <span className="block" key={i}><HospitalShortcut channel="beijing-pumch" label={link[1]}/></span>;
   if(link) return <a key={i} href={link[2]}>{link[1]}</a>;
   if(part.startsWith('**')&&part.endsWith('**')) return <strong key={i}>{part.slice(2,-2)}</strong>;
   return part;
