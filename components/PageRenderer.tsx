@@ -13,7 +13,41 @@ import { shareCard } from "../lib/share-card";
 import { nativeRoutes } from "./native/registry";
 
 // One reload when a hashed chunk from the page's deploy is gone. The next deploy keeps those files; this covers the open tab.
-const CHUNK_RELOAD_SCRIPT = `(function(){try{var k="shipsite-chunk-reload:"+location.pathname;function once(){try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,"1")}catch(e){return}location.reload()}addEventListener("error",function(e){var t=e.target;if(!t||(t.tagName!=="SCRIPT"&&t.tagName!=="LINK"))return;if(String(t.src||t.href||"").indexOf("/_next/static/")>=0)once()},true);addEventListener("unhandledrejection",function(e){var r=e.reason;if(r&&(r.name==="ChunkLoadError"||/ChunkLoadError|Loading chunk .+ failed/.test(String((r&&r.message)||r))))once()})}catch(e){}})();`;
+const CHUNK_RELOAD_SCRIPT = `(function(){
+  var key="shipsite-chunk-reload:"+location.pathname, interacted=false, notice;
+  function protect(){
+    interacted=true;
+    if(notice){notice.remove();notice=null}
+  }
+  ["click","submit","input","change","paste","drop"].forEach(function(type){
+    addEventListener(type,protect,true);
+  });
+  function recover(){
+    if(interacted){
+      if(notice)return;
+      notice=document.createElement("div");
+      notice.setAttribute("role","alert");
+      notice.style.cssText="position:fixed;bottom:0;left:0;right:0;z-index:9999;background:var(--text);color:var(--surface);padding:1rem;text-align:center;pointer-events:none";
+      notice.textContent="Part of the page couldn’t load. Check your connection and try the action again.";
+      document.body.appendChild(notice);
+      return;
+    }
+    try{
+      if(sessionStorage.getItem(key))return;
+      sessionStorage.setItem(key,"1");
+    }catch(e){return}
+    location.reload();
+  }
+  addEventListener("error",function(e){
+    var t=e.target;
+    if(!t||(t.tagName!=="SCRIPT"&&t.tagName!=="LINK"))return;
+    if(String(t.src||t.href||"").indexOf("/_next/static/")>=0)recover();
+  },true);
+  addEventListener("unhandledrejection",function(e){
+    var r=e.reason;
+    if(r&&(r.name==="ChunkLoadError"||/ChunkLoadError|Loading chunk .+ failed/.test(String(r.message||r))))recover();
+  });
+})();`;
 
 function isPlaceholderHost(host: string): boolean {
   return /\.example(?:\.com)?$/i.test(host) || host.endsWith(".example");
